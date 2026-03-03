@@ -1,0 +1,115 @@
+body {
+  background-color: black;
+  color: white;
+}
+
+.navigation-panel {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between; /* ini untuk mengatur tata letak anak anaknya*/
+  align-items: center;
+}
+
+.navigation-list {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+  padding: 0;
+  display: none;
+}
+
+.card {
+  height: 200px;
+  width: 200px;
+  background-color: aqua;
+  transform: translate(20px 20px);
+}
+
+.galery {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: 800px;
+  background-color: blanchedalmond;
+  align-items: center;
+  justify-content: center;
+}
+
+.galery-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.galery-2 {
+  display: grid;
+  grid-template-columns: repeat(5, 25%);
+  grid-template-rows: 400px auto;
+  gap: 16px;
+}
+
+.action-button {
+  display: none;
+}
+
+.random-object {
+  height: 900px;
+  width: 900px;
+  background: blue;
+  position: relative;
+}
+
+.floating-object-1 {
+  height: 200px;
+  width: 200px;
+  background-color: yellow;
+  opacity: 1;
+  transition: all 0.3s ease;
+}
+
+.floating-object-2 {
+  height: 200px;
+  width: 200px;
+  background-color: yellow;
+  opacity: 1;
+  animation: berputar 1s ease;
+}
+
+.floating-object-1:hover {
+  transform: rotate(0deg);
+  opacity: 0;
+}
+
+@keyframes berputar {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(90deg);
+  }
+}
+
+@media (min-width: 768px) {
+  .galery {
+    flex-direction: row;
+  }
+
+  .card {
+    background-color: red;
+  }
+}
+
+@media (min-width: 1024px) {
+  .navigation-list {
+    display: flex;
+  }
+
+  .burger-menu {
+    display: none;
+  }
+
+  .action-button {
+    display: block;
+  }
+}
